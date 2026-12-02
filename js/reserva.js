@@ -293,7 +293,7 @@ function mostrarConfirmacion(nombre, codigo) {
   confirmada.querySelector('[data-conf-codigo]').textContent = codigo;
   confirmada.querySelector('[data-conf-texto]').textContent = `${servicio.nombre} con ${barbero.nombre}, el ${dia} a las ${hora}. Llega 5 minutos antes.`;
   const mensaje = `Hola FILO, aparté una cita: ${servicio.nombre} con ${barbero.nombre}, el ${dia} a las ${hora}. Código ${codigo}.`;
-  confirmada.querySelector('[data-conf-whatsapp]').href = `https://wa.me/?text=${encodeURIComponent(mensaje)}`;
+  confirmada.querySelector('[data-conf-whatsapp]').href = `https://wa.me/584223243034?text=${encodeURIComponent('[Demo FILO] ' + mensaje)}`;
   const calendario = confirmada.querySelector('[data-conf-calendario]');
   if (calendario.href.startsWith('blob:')) URL.revokeObjectURL(calendario.href);
   calendario.href = URL.createObjectURL(new Blob([archivoCalendario(servicio, barbero, codigo)], { type: 'text/calendar' }));
