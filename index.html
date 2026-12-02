@@ -12,11 +12,11 @@
 <meta property="og:image" content="https://filo-barberia-caracas.vercel.app/img/fondos/portada.webp" />
 <meta property="og:url" content="https://filo-barberia-caracas.vercel.app/" />
 <meta name="twitter:card" content="summary_large_image" />
-  <meta name="theme-color" content="#0f0e0d" />
+  <meta name="theme-color" content="#0f1a33" />
   <link rel="icon" href="img/logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;900&family=Figtree:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500;1,700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Zilla+Slab:ital,wght@0,500;0,700;1,500;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/estilos.css" />
 </head>
 <body>
@@ -26,7 +26,7 @@
   </div>
 
   <header class="encabezado">
-    <a class="encabezado__logo" href="#inicio" aria-label="FILO, ir al inicio">FILO<span>.</span></a>
+    <a class="encabezado__logo logo" href="#inicio" aria-label="FILO, ir al inicio"><i class="logo__poste" aria-hidden="true"></i>FILO</a>
     <nav class="encabezado__menu" aria-label="Menú principal">
       <a href="#servicios">Servicios</a>
       <a href="#antes">Antes y después</a>
@@ -70,6 +70,14 @@
         <span>Fade</span><span>Taper</span><span>Barba a navaja</span><span>Diseños</span><span>Toalla caliente</span><span>Niños</span>
       </div>
     </div>
+
+    <!-- Cifras -->
+    <section class="cifras" aria-label="FILO en números">
+      <div class="cifras__item"><b>6.000+</b><span>cortes al año</span></div>
+      <div class="cifras__item"><b>4</b><span>barberos con silla propia</span></div>
+      <div class="cifras__item"><b>8</b><span>servicios, de 5 a 15 dólares</span></div>
+      <div class="cifras__item"><b>10 min</b><span>de espera máxima con cita</span></div>
+    </section>
 
     <!-- Capítulos -->
     <section class="capitulos" data-capitulos aria-label="Así se trabaja en FILO">
@@ -248,7 +256,7 @@
         <p class="cabeza__texto">Cada corte suma un sello. Al llenar cinco, el siguiente es gratis. Toca la tarjeta para ver cómo se llena.</p>
       </div>
       <button class="tarjeta-sellos" type="button" data-sellos aria-label="Sumar un sello de ejemplo">
-        <span class="tarjeta-sellos__marca">FILO<span>.</span></span>
+        <span class="tarjeta-sellos__marca logo" aria-hidden="true"><i class="logo__poste" aria-hidden="true"></i>FILO</span>
         <span class="tarjeta-sellos__fila" data-sellos-fila></span>
         <span class="tarjeta-sellos__pie" data-sellos-texto>0 de 5 sellos</span>
       </button>
@@ -258,10 +266,24 @@
     <section class="opiniones" aria-labelledby="opiniones-titulo">
       <h2 class="titulo" id="opiniones-titulo" data-revelar>Lo que dicen <em>en la silla</em></h2>
       <div class="opiniones__lista">
-        <figure class="opinion" data-revelar><blockquote>“Llegué con la foto de un fade que vi en TikTok y Andrés lo dejó igualito. Ya no voy a otro lado.”</blockquote><figcaption>Daniel R. · Chacao</figcaption></figure>
-        <figure class="opinion" data-revelar><blockquote>“La barba con toalla caliente de Kevin es otro nivel. Salí oliendo a señor importante.”</blockquote><figcaption>Gustavo P. · Altamira</figcaption></figure>
+        <figure class="opinion" data-revelar><blockquote>“Llegué con la foto de un fade que vi en TikTok y Rafael lo dejó igualito. Ya no voy a otro lado.”</blockquote><figcaption>Daniel R. · Chacao</figcaption></figure>
+        <figure class="opinion" data-revelar><blockquote>“La barba con toalla caliente de Anthony es otro nivel. Salí oliendo a señor importante.”</blockquote><figcaption>Gustavo P. · Altamira</figcaption></figure>
         <figure class="opinion" data-revelar><blockquote>“Reservé por la web a las 11:00 PM y al día siguiente no esperé ni cinco minutos.”</blockquote><figcaption>Jesús M. · Los Palos Grandes</figcaption></figure>
       </div>
+    </section>
+
+    <!-- Tu visita -->
+    <section class="visita" aria-labelledby="visita-titulo">
+      <div class="visita__texto" data-revelar>
+        <p class="etiqueta">Cómo es venir</p>
+        <h2 class="titulo" id="visita-titulo">Tu visita, <em>paso a paso</em></h2>
+        <ol class="visita__pasos">
+          <li><b>01</b><div><h3>Llegas y te sientas</h3><p>Te recibimos con un café o un agua fría. Si reservaste, tu silla ya está lista.</p></div></li>
+          <li><b>02</b><div><h3>Hablamos del corte</h3><p>Traes la foto, el barbero te dice qué funciona con tu cabello y tu cara, y acuerdan el resultado.</p></div></li>
+          <li><b>03</b><div><h3>Corte, toalla y espejo</h3><p>Máquina, tijera o navaja, toalla caliente al final y revisión en el espejo antes de cobrar.</p></div></li>
+        </ol>
+      </div>
+      <img class="visita__foto" src="img/fondos/sillon.webp" alt="Barbero y cliente en el sillón de FILO" loading="lazy" data-revelar />
     </section>
 
     <!-- Visítanos -->
@@ -290,7 +312,7 @@
         <details name="faq" open><summary>¿Y si llego tarde?</summary><p>Te esperamos 10 minutos. Después de eso, la silla pasa al que está en la fila y te buscamos el siguiente hueco libre.</p></details>
         <details name="faq"><summary>¿Cómo cancelo o cambio la cita?</summary><p>Escríbenos por WhatsApp con tu código (FILO-…) y te la movemos. Si cancelas con dos horas de anticipación, no pasa nada.</p></details>
         <details name="faq"><summary>¿Tengo que pagar para reservar?</summary><p>No. Pagas en la barbería cuando terminas, como prefieras.</p></details>
-        <details name="faq"><summary>¿Atienden niños?</summary><p>Sí, hasta 12 años, sobre todo con Mateo, que tiene la paciencia de un santo.</p></details>
+        <details name="faq"><summary>¿Atienden niños?</summary><p>Sí, hasta 12 años, sobre todo con Don Gregorio, que tiene la paciencia de un santo.</p></details>
         <details name="faq"><summary>¿Esto es una barbería de verdad?</summary><p>No: FILO es una barbería inventada para un portafolio. Las reservas sí funcionan (se guardan en una base de datos de prueba), pero nadie te va a cortar el pelo.</p></details>
       </div>
     </section>
@@ -302,7 +324,7 @@
   </main>
 
   <footer class="pie">
-    <p class="pie__marca" aria-hidden="true">FILO<span>.</span></p>
+    <p class="pie__marca logo" aria-hidden="true"><i class="logo__poste" aria-hidden="true"></i>FILO</p>
     <div class="pie__fila">
       <p><strong>Proyecto de portafolio.</strong> FILO es una barbería ficticia: nombres, precios, opiniones y dirección son de ejemplo.</p>
       <p>Fotos: <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a> · Mapa: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · <a href="privacidad.html">Privacidad</a> · <a href="panel.html">Panel del dueño</a></p>

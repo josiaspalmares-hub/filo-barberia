@@ -5,8 +5,8 @@
   --tinta: #1b1916;
   --gris: #6a6157;
   --linea: rgba(27, 25, 22, 0.12);
-  --cobre: #c8743a;
-  --cobre-oscuro: #9a5422;
+  --cobre: #c42f38;
+  --cobre-oscuro: #9c1f27;
   --verde: #2f7a49;
   --rojo: #a3300a;
   --titular: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
@@ -57,7 +57,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 500; text-trans
 .cifra__numero { margin: 0; font-family: var(--titular); font-size: 48px; font-weight: 900; line-height: 1; }
 .cifra__texto { margin: 4px 0 0; color: var(--gris); font-size: 14px; }
 /* Tarjeta del dinero */
-.cifra--cobre { border-color: rgba(200, 116, 58, 0.4); background: linear-gradient(135deg, rgba(200, 116, 58, 0.22), rgba(251, 248, 243, 0.6)); backdrop-filter: blur(8px); }
+.cifra--cobre { border-color: rgba(196, 47, 56, 0.4); background: linear-gradient(135deg, rgba(196, 47, 56, 0.22), rgba(251, 248, 243, 0.6)); backdrop-filter: blur(8px); }
 .controles { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin: 28px 0 12px; }
 .selector { display: grid; gap: 6px; font-size: 13px; font-weight: 700; }
 .barberos-filtro { display: flex; gap: 6px; flex-wrap: wrap; }

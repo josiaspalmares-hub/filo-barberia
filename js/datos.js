@@ -12,10 +12,10 @@ export const servicios = [
 ];
 
 export const barberos = [
-  { id: 'andres', nombre: 'Andrés', apodo: 'El de los fades', anos: 9, foto: 'equipo/b1', fuerte: 'Fades y taper' },
-  { id: 'kevin', nombre: 'Kevin', apodo: 'Mano de seda', anos: 6, foto: 'equipo/b2', fuerte: 'Barba a navaja' },
-  { id: 'luis', nombre: 'Luis', apodo: 'El artista', anos: 7, foto: 'equipo/b3', fuerte: 'Diseños y líneas' },
-  { id: 'mateo', nombre: 'Mateo', apodo: 'El veterano', anos: 15, foto: 'equipo/b4', fuerte: 'Clásicos y niños' },
+  { id: 'andres', nombre: 'Rafael', apodo: 'El de los fades', anos: 9, foto: 'equipo/b1', fuerte: 'Fades y taper' },
+  { id: 'kevin', nombre: 'Anthony', apodo: 'Mano de seda', anos: 6, foto: 'equipo/b2', fuerte: 'Barba a navaja' },
+  { id: 'luis', nombre: 'Elías', apodo: 'El artista', anos: 7, foto: 'equipo/b3', fuerte: 'Diseños y líneas' },
+  { id: 'mateo', nombre: 'Don Gregorio', apodo: 'El veterano', anos: 15, foto: 'equipo/b4', fuerte: 'Clásicos y niños' },
 ];
 
 // Horario en hora de Caracas, turnos de 30 min
