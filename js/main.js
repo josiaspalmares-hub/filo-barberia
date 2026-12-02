@@ -15,6 +15,16 @@ Promise.race([Promise.all([paginaLista, new Promise((r) => setTimeout(r, 900))])
 // Con movimiento reducido el video de la portada no corre: queda el cartel.
 const video = document.querySelector('[data-video-portada]');
 if (reducirMovimiento) video.pause();
+// El video (1 a 1,4 MB) se pide cuando la página ya cargó, para que no compita con el primer pintado; mientras tanto se ve el cartel
+const ahorroDatos = navigator.connection?.saveData === true;
+const iniciarVideo = () => {
+  if (reducirMovimiento || ahorroDatos) return;
+  video.querySelectorAll('source[data-src]').forEach((fuente) => { fuente.src = fuente.dataset.src; });
+  video.load();
+  video.play().catch((error) => console.warn('El video de la portada no pudo iniciar:', error.message));
+};
+if (document.readyState === 'complete') iniciarVideo();
+else addEventListener('load', iniciarVideo, { once: true });
 
 // ---- Encabezado ----
 const encabezado = document.querySelector('.encabezado');

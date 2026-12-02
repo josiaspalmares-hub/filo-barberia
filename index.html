@@ -19,7 +19,8 @@
   <link rel="icon" href="img/logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Zilla+Slab:ital,wght@0,500;0,700;1,500;1,700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Zilla+Slab:ital,wght@0,500;0,700;1,500;1,700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Zilla+Slab:ital,wght@0,500;0,700;1,500;1,700&display=swap" /></noscript>
   <link rel="stylesheet" href="css/estilos.css" />
 </head>
 <body>
@@ -45,9 +46,9 @@
   <main>
     <!-- Portada -->
     <section class="portada" id="inicio">
-      <video class="portada__foto" data-video-portada autoplay muted loop playsinline preload="metadata" poster="media/portada-cartel.webp" aria-hidden="true">
-        <source media="(max-width: 640px)" src="media/portada-movil.mp4" type="video/mp4" />
-        <source src="media/portada-pc.mp4" type="video/mp4" />
+      <video class="portada__foto" data-video-portada muted loop playsinline preload="none" poster="media/portada-cartel.webp" aria-hidden="true">
+        <source media="(max-width: 640px)" data-src="media/portada-movil.mp4" type="video/mp4" />
+        <source data-src="media/portada-pc.mp4" type="video/mp4" />
       </video>
       <div class="portada__velo"></div>
       <div class="portada__contenido">
@@ -88,7 +89,7 @@
     <!-- Capítulos -->
     <section class="capitulos" data-capitulos aria-label="Así se trabaja en FILO">
       <div class="capitulos__fijo">
-        <img class="capitulos__foto activa" src="img/fondos/local2.webp" alt="" />
+        <img class="capitulos__foto activa" src="img/fondos/local2.webp" alt="" loading="lazy" decoding="async" />
         <img class="capitulos__foto" src="img/cortes/k10.webp" alt="" loading="lazy" />
         <img class="capitulos__foto" src="img/cortes/fade-a.webp" alt="" loading="lazy" />
         <div class="capitulos__velo"></div>
@@ -121,8 +122,8 @@
         <p class="cabeza__texto cabeza__texto--claro">Mismo cliente, misma silla, 45 minutos después. Taper con la nuca limpia a navaja.</p>
       </div>
       <div class="comparador" data-comparador style="--corte: 50%">
-        <img src="img/cortes/k03.webp" alt="Antes: cabello largo en la nuca" class="comparador__foto" />
-        <img src="img/cortes/k04.webp" alt="Después: taper con la nuca limpia" class="comparador__foto comparador__foto--despues" />
+        <img src="img/cortes/k03.webp" alt="Antes: cabello largo en la nuca" class="comparador__foto" loading="lazy" decoding="async" />
+        <img src="img/cortes/k04.webp" alt="Después: taper con la nuca limpia" class="comparador__foto comparador__foto--despues" loading="lazy" decoding="async" />
         <span class="comparador__etiqueta comparador__etiqueta--antes" aria-hidden="true">Antes</span>
         <span class="comparador__etiqueta comparador__etiqueta--despues" aria-hidden="true">Después</span>
         <div class="comparador__barra" aria-hidden="true"><span class="comparador__mango">⟷</span></div>
