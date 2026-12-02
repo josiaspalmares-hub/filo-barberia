@@ -7,7 +7,10 @@ const reducirMovimiento = matchMedia('(prefers-reduced-motion: reduce)').matches
 
 // ---- Carga ----
 const carga = document.querySelector('.carga');
-addEventListener('load', () => setTimeout(() => carga.classList.add('oculta'), 400));
+// La pantalla de carga dura al menos 0,9 s y como máximo 2,2 s, aunque la red sea lenta
+const ocultarCarga = () => carga.classList.add('oculta');
+const paginaLista = document.readyState === 'complete' ? Promise.resolve() : new Promise((r) => addEventListener('load', r, { once: true }));
+Promise.race([Promise.all([paginaLista, new Promise((r) => setTimeout(r, 900))]), new Promise((r) => setTimeout(r, 2200))]).then(ocultarCarga);
 
 // Con movimiento reducido el video de la portada no corre: queda el cartel.
 const video = document.querySelector('[data-video-portada]');

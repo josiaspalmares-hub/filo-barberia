@@ -81,9 +81,16 @@ em { font-family: var(--serif); font-style: italic; font-weight: 500; text-trans
 .poste--chico { width: 18px; height: 90px; }
 
 /* ============ Carga ============ */
-.carga { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; align-content: center; gap: 24px; background: var(--negro); transition: opacity 0.6s ease 0.1s, visibility 0.6s; }
-.carga.oculta { opacity: 0; visibility: hidden; }
-.carga__texto { margin: 0; color: var(--gris-claro); font-size: 14px; letter-spacing: 0.1em; }
+.carga { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: var(--negro); clip-path: polygon(0 0, 100% 0, 100% 100%, 0 calc(100% - 7vw)); transition: transform 0.85s var(--curva); }
+.carga.oculta { transform: translateY(-110%); pointer-events: none; }
+.carga__marca { display: grid; justify-items: center; gap: 22px; color: var(--hueso); }
+.carga .logo { font-size: clamp(64px, 15vw, 128px); animation: entrar-logo 0.7s var(--curva) both; }
+.carga__linea { position: relative; width: min(280px, 60vw); height: 2px; overflow: hidden; background: rgba(244, 240, 232, 0.18); }
+.carga__linea::after { content: ''; position: absolute; inset: 0; background: var(--cobre); transform: scaleX(0); transform-origin: left; animation: llenar-carga 1.5s var(--curva) 0.2s forwards; }
+.carga__texto { margin: 0; color: var(--gris-claro); font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; }
+@keyframes entrar-logo { from { opacity: 0; transform: translateY(14px); } }
+@keyframes llenar-carga { to { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { .carga .logo, .carga__linea::after { animation: none; } .carga__linea::after { transform: none; } .carga { transition: opacity 0.3s; } .carga.oculta { transform: none; opacity: 0; } }
 
 /* ============ Encabezado ============ */
 .encabezado {
